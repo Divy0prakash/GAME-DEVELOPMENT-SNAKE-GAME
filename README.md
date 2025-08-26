@@ -48,9 +48,12 @@ Deliverable
 
 A fully functional C++ executable game.
 
-##OUTPUT
-
-
 Demonstrates integration of SFML/SDL for graphics and audio.
 
 Provides an engaging user experience with progressive difficulty.
+
+##OUTPUT
+
+<img width="310" height="219" alt="Image" src="https://github.com/user-attachments/assets/c4af158f-7154-4ea5-8eba-eb9f0bf59b19" />
+<img width="253" height="125" alt="Image" src="https://github.com/user-attachments/assets/b9fee2d2-ff29-47fd-8d48-e64b1156bb79" />
+<img width="299" height="152" alt="Image" src="https://github.com/user-attachments/assets/6dc34c3e-b104-4900-9587-5bdbf76962b7" />
